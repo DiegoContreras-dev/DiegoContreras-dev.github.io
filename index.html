@@ -97,7 +97,7 @@ footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sa
     <p class="job">Desarrollador Backend, Ing. en TI (UCN)</p>
     <h1>Diego Contreras</h1>
     <p class="lead">Construyo APIs y servicios backend (Node.js/NestJS, Go y Python) con bases de datos, contenedores y CI/CD. También manejo frontend con React y Next.js, así que puedo llevar una idea de punta a punta. Desde Atacama, Chile, trabajo remoto.</p>
-    <a class="btn" href="#cotizar">Cotiza tu proyecto</a><a class="btn alt wa" href="#contacto">Escríbeme por WhatsApp</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">GitHub</a>
+    <a class="btn" href="#cotizar">Cotiza tu proyecto</a><a class="btn alt" href="mailto:diegocontrerasdev@proton.me">Escríbeme por correo</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">GitHub</a>
   </div>
 </div>
 
@@ -149,7 +149,7 @@ footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sa
 
 <section id="cotizar" class="quote"><div class="wrap">
   <h2>Cotiza tu proyecto</h2>
-  <p class="sub">Los valores son referenciales y se ajustan según el alcance. Elige el tipo de proyecto, cuéntame qué necesitas y se abre WhatsApp con tu solicitud ya escrita. Te respondo con una propuesta.</p>
+  <p class="sub">Los valores son referenciales y se ajustan según el alcance. Elige el tipo de proyecto, cuéntame qué necesitas y se abre tu correo con la solicitud ya escrita. Te respondo con una propuesta.</p>
   <form id="qf">
     <fieldset><legend>¿Qué tipo de proyecto es?</legend>
       <label class="tier"><input type="radio" name="t" value="Página web simple (landing, sin backend)" data-p="desde $120.000 CLP" required><div><b>Página web simple</b><span>Landing o sitio informativo. No necesita backend: es rápida, segura y barata de mantener.</span><em class="pr">Desde $120.000 CLP</em><small>Plazo orientativo: 3 a 7 días</small></div></label>
@@ -172,35 +172,30 @@ footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sa
       <div><label for="qp">¿Para cuándo lo necesitas?</label><select id="qp"><option>Sin apuro</option><option>En 1 mes</option><option>En 2 semanas</option><option>Urgente (esta semana)</option></select></div>
     </div>
     <div class="full"><label for="qd">Cuéntame tu idea (si es distinta a las opciones de arriba, descríbela aquí)</label><textarea id="qd" rows="4" placeholder="Qué quieres construir y para quién."></textarea></div>
-    <button class="btn" type="submit">Enviar cotización por WhatsApp</button>
-    <p class="note">Esta página no guarda tus datos: solo arma el mensaje y abre WhatsApp.</p>
+    <button class="btn" type="submit">Enviar cotización por correo</button>
+    <p class="note">Esta página no guarda tus datos: solo arma el mensaje y abre tu programa de correo.</p>
   </form>
 </div></section>
 
 <section id="contacto" class="contact"><div class="wrap">
   <h2>Hablemos</h2>
   <p class="sub">Cotizar no cuesta nada. Cuéntame qué necesitas y te respondo con una propuesta.</p>
-  <a class="btn wa" id="wa" href="#contacto" data-n="NTY5OTA4NDczMDA=" data-m="SG9sYSBEaWVnbywgdmkgdHUgcMOhZ2luYSB5IHF1aWVybyBjb3RpemFy">Escríbeme por WhatsApp</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">github.com/DiegoContreras-dev</a>
+  <a class="btn" href="mailto:diegocontrerasdev@proton.me">diegocontrerasdev@proton.me</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">github.com/DiegoContreras-dev</a>
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 Diego Contreras · Atacama, Chile</div></footer>
 <script>
-(function(){var w=document.getElementById('wa');
-function num(){return atob(w.dataset.n)}
-function go(e){e.preventDefault();var m=atob(w.dataset.m);
-location.href='https://wa.me/'+num()+'?text='+encodeURIComponent(decodeURIComponent(escape(m)));}
-document.querySelectorAll('a.wa').forEach(function(a){a.addEventListener('click',go)});
 document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
 var o=[].map.call(f.querySelectorAll('input[name=o]:checked'),function(x){return x.value});
 var t=f.querySelector('input[name=t]:checked');
 var msg='Hola Diego, quiero cotizar un proyecto.
+
 Nombre: '+f.n.value+'
 Tipo: '+(t?t.value:'')+(t&&t.dataset.p?' ('+t.dataset.p+')':'')+'
 Necesito: '+(o.length?o.join(', '):'por definir')+'
 Plazo: '+f.querySelector('#qp').value+'
 Idea: '+(f.querySelector('#qd').value||'te cuento por aquí');
-location.href='https://wa.me/'+num()+'?text='+encodeURIComponent(msg);});
-var n=num();w.title='+'+n.slice(0,2)+' '+n.slice(2,3)+' '+n.slice(3,7)+' '+n.slice(7);})();
+location.href='mailto:diegocontrerasdev@proton.me?subject='+encodeURIComponent('Cotización: '+f.n.value)+'&body='+encodeURIComponent(msg);});
 </script>
 </body>
 </html>
