@@ -63,11 +63,33 @@ dl.colab dt{font-family:var(--sans);font-weight:700}
 .contact .btn:hover{background:var(--sky);color:#fff;border-color:var(--sky)}
 .contact .btn.alt{background:transparent;color:var(--paper)}
 footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sans);font-size:.9rem}
+
+.navcta{background:var(--ink);color:var(--paper)!important;padding:6px 14px;font-weight:700}
+.top nav a.navcta:hover{background:var(--sky);text-decoration:none}
+.quote fieldset{border:none;margin:0 0 28px;padding:0}
+.quote legend{font-family:var(--sans);font-weight:700;font-size:1.1rem;margin-bottom:12px}
+.tier{display:grid;grid-template-columns:28px 1fr;gap:6px 12px;border:1px solid var(--ink);padding:16px 18px;margin-bottom:12px;cursor:pointer;background:var(--paper)}
+.tier:has(input:checked){background:var(--sand);outline:2px solid var(--ink)}
+.tier input{margin-top:6px;accent-color:var(--sky);width:18px;height:18px}
+.tier b{font-family:var(--sans);font-size:1.1rem;display:block}
+.tier span{color:var(--mut);font-size:1.02rem;display:block}
+.tier small{display:block;margin-top:4px;font-family:var(--sans);font-weight:500;font-size:.88rem}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px}
+.opts label{font-family:var(--sans);font-weight:500;display:flex;gap:10px;align-items:center}
+.opts input{accent-color:var(--sky);width:18px;height:18px}
+.fld{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.fld label{font-family:var(--sans);font-weight:700;font-size:.95rem;display:block}
+.fld input,.fld select,.fld textarea,.full textarea{width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--ink);background:#fff;font:inherit;font-size:1rem;border-radius:0}
+.full{margin-bottom:20px}
+.full label{font-family:var(--sans);font-weight:700;font-size:.95rem}
+.tier .pr{display:block;font-style:normal;font-family:var(--sans);font-weight:700;color:var(--sky);margin-top:6px}
+.note{color:var(--mut);font-size:.95rem;margin-top:6px}
+@media(max-width:820px){.fld{grid-template-columns:1fr}}
 @media(max-width:820px){.hero{grid-template-columns:1fr;gap:28px;padding:40px 0}.hero img{width:200px;height:250px}.srv{grid-template-columns:1fr}dl.colab{grid-template-columns:1fr}dl.colab dt{border:none;padding-bottom:0}.stk th{width:auto;display:block;border:none;padding-bottom:0}.stk td{display:block}figure{overflow-x:auto}figure svg{min-width:620px}}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>Diego Contreras</span><nav><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav></div></div>
+<div class="top"><div class="wrap"><span>Diego Contreras</span><nav><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><a class="navcta" href="#cotizar">Cotizar</a></nav></div></div>
 <main>
 <div class="wrap hero">
   <img src="foto.jpg" alt="Diego Contreras" width="260" height="330">
@@ -75,7 +97,7 @@ footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sa
     <p class="job">Desarrollador Backend, Ing. en TI (UCN)</p>
     <h1>Diego Contreras</h1>
     <p class="lead">Construyo APIs y servicios backend (Node.js/NestJS, Go y Python) con bases de datos, contenedores y CI/CD. También manejo frontend con React y Next.js, así que puedo llevar una idea de punta a punta. Desde Atacama, Chile, trabajo remoto.</p>
-    <a class="btn wa" href="#contacto">Escríbeme por WhatsApp</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">GitHub</a>
+    <a class="btn" href="#cotizar">Cotiza tu proyecto</a><a class="btn alt wa" href="#contacto">Escríbeme por WhatsApp</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">GitHub</a>
   </div>
 </div>
 
@@ -125,6 +147,36 @@ footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sa
   </ul>
 </div></section>
 
+<section id="cotizar" class="quote"><div class="wrap">
+  <h2>Cotiza tu proyecto</h2>
+  <p class="sub">Los valores son referenciales y se ajustan según el alcance. Elige el tipo de proyecto, cuéntame qué necesitas y se abre WhatsApp con tu solicitud ya escrita. Te respondo con una propuesta.</p>
+  <form id="qf">
+    <fieldset><legend>¿Qué tipo de proyecto es?</legend>
+      <label class="tier"><input type="radio" name="t" value="Página web simple (landing, sin backend)" data-p="desde $120.000 CLP" required><div><b>Página web simple</b><span>Landing o sitio informativo. No necesita backend: es rápida, segura y barata de mantener.</span><em class="pr">Desde $120.000 CLP</em><small>Plazo orientativo: 3 a 7 días</small></div></label>
+      <label class="tier"><input type="radio" name="t" value="Tráfico medio (100 a 1.000 usuarios a la vez)" data-p="desde $1.200.000 CLP"><div><b>Tráfico medio: 100 a 1.000 usuarios a la vez</b><span>API con base de datos, caché y contenedores, con balanceo de carga y pruebas de carga.</span><em class="pr">Desde $1.200.000 CLP</em><small>Plazo orientativo: 3 a 6 semanas</small></div></label>
+      <label class="tier"><input type="radio" name="t" value="Alto tráfico (más de 1.500 usuarios simultáneos)" data-p="desde $3.500.000 CLP"><div><b>Alto tráfico: más de 1.500 usuarios simultáneos</b><span>Arquitectura escalable: varias instancias, colas, caché, réplicas de base de datos y monitoreo. Se cotiza a medida tras un análisis.</span><em class="pr">Desde $3.500.000 CLP · cotización a medida</em><small>Plazo: se define tras el análisis</small></div></label>
+      <label class="tier"><input type="radio" name="t" value="Mi idea es distinta (a medida)"><div><b>Mi idea es distinta</b><span>Si lo que necesitas no calza con estas opciones, descríbelo abajo y te cotizo a medida.</span><em class="pr">A medida</em></div></label>
+    </fieldset>
+    <fieldset><legend>¿Qué necesita? (opcional)</legend>
+      <div class="opts">
+        <label><input type="checkbox" name="o" value="Login de usuarios"> Login de usuarios</label>
+        <label><input type="checkbox" name="o" value="Pagos en línea"> Pagos en línea</label>
+        <label><input type="checkbox" name="o" value="Panel de administración"> Panel de administración</label>
+        <label><input type="checkbox" name="o" value="Correos automáticos"> Correos automáticos</label>
+        <label><input type="checkbox" name="o" value="Bot de Telegram o WhatsApp"> Bot de Telegram o WhatsApp</label>
+        <label><input type="checkbox" name="o" value="Despliegue y dominio"> Despliegue y dominio</label>
+      </div>
+    </fieldset>
+    <div class="fld">
+      <div><label for="qn">Tu nombre</label><input id="qn" name="n" autocomplete="name" required></div>
+      <div><label for="qp">¿Para cuándo lo necesitas?</label><select id="qp"><option>Sin apuro</option><option>En 1 mes</option><option>En 2 semanas</option><option>Urgente (esta semana)</option></select></div>
+    </div>
+    <div class="full"><label for="qd">Cuéntame tu idea (si es distinta a las opciones de arriba, descríbela aquí)</label><textarea id="qd" rows="4" placeholder="Qué quieres construir y para quién."></textarea></div>
+    <button class="btn" type="submit">Enviar cotización por WhatsApp</button>
+    <p class="note">Esta página no guarda tus datos: solo arma el mensaje y abre WhatsApp.</p>
+  </form>
+</div></section>
+
 <section id="contacto" class="contact"><div class="wrap">
   <h2>Hablemos</h2>
   <p class="sub">Cotizar no cuesta nada. Cuéntame qué necesitas y te respondo con una propuesta.</p>
@@ -134,10 +186,21 @@ footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sa
 <footer><div class="wrap">© 2026 Diego Contreras · Atacama, Chile</div></footer>
 <script>
 (function(){var w=document.getElementById('wa');
-function go(e){e.preventDefault();var n=atob(w.dataset.n),m=atob(w.dataset.m);
-location.href='https://wa.me/'+n+'?text='+encodeURIComponent(decodeURIComponent(escape(m)));}
+function num(){return atob(w.dataset.n)}
+function go(e){e.preventDefault();var m=atob(w.dataset.m);
+location.href='https://wa.me/'+num()+'?text='+encodeURIComponent(decodeURIComponent(escape(m)));}
 document.querySelectorAll('a.wa').forEach(function(a){a.addEventListener('click',go)});
-var n=atob(w.dataset.n);w.title='+'+n.slice(0,2)+' '+n.slice(2,3)+' '+n.slice(3,7)+' '+n.slice(7);})();
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+var o=[].map.call(f.querySelectorAll('input[name=o]:checked'),function(x){return x.value});
+var t=f.querySelector('input[name=t]:checked');
+var msg='Hola Diego, quiero cotizar un proyecto.
+Nombre: '+f.n.value+'
+Tipo: '+(t?t.value:'')+(t&&t.dataset.p?' ('+t.dataset.p+')':'')+'
+Necesito: '+(o.length?o.join(', '):'por definir')+'
+Plazo: '+f.querySelector('#qp').value+'
+Idea: '+(f.querySelector('#qd').value||'te cuento por aquí');
+location.href='https://wa.me/'+num()+'?text='+encodeURIComponent(msg);});
+var n=num();w.title='+'+n.slice(0,2)+' '+n.slice(2,3)+' '+n.slice(3,7)+' '+n.slice(7);})();
 </script>
 </body>
 </html>
