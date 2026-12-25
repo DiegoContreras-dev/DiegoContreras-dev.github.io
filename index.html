@@ -3,199 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diego Contreras | Desarrollador Backend</title>
-<meta name="description" content="Desarrollador backend (Ing. en TI, UCN) con base en frontend. APIs, microservicios, bases de datos, Docker y CI/CD. Proyectos y arquitectura.">
+<title>Páginas web y reservas en La Serena y Coquimbo | Diego Contreras</title>
+<meta name="description" content="Páginas web para pymes de La Serena, Coquimbo y todo Chile. Sitios desde $150.000 y webs con reservas y pagos desde $400.000. Cotiza con Diego Contreras.">
+<meta property="og:title" content="Páginas web para pymes | Diego Contreras"><meta property="og:description" content="Sitios desde $150.000 y webs con reservas y pagos en línea."><meta property="og:image" content="https://diegocontreras-dev.github.io/foto.jpg"><meta property="og:url" content="https://diegocontreras-dev.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#F3F5F2;--ink:#0F1B26;--mut:#4a5865;--sand:#E7DFCF;--line:#c9cfc8;--sky:#2459C3;--sans:"Schibsted Grotesk",system-ui,sans-serif;--serif:"Newsreader",Georgia,serif}
+:root{--paper:#F3F5F2;--white:#fff;--ink:#0F1B26;--mut:#4A5865;--sand:#E7DFCF;--line:#CDD4CF;--sky:#2459C3;--deep:#173F8F;--sans:"Schibsted Grotesk",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.12rem;line-height:1.65}
-a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--paper);color:var(--ink);font:400 1.06rem/1.6 var(--sans)}
+a{color:inherit}ul{list-style:none}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-.top{border-bottom:1px solid var(--ink)}
-.top .wrap{display:flex;justify-content:space-between;align-items:baseline;padding-top:16px;padding-bottom:16px;font-family:var(--sans);font-weight:500;font-size:.95rem;gap:16px;flex-wrap:wrap}
-.top nav a{margin-left:22px;text-decoration:none}
-.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.hero{padding:64px 24px 72px;display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:end}
-.hero img{width:260px;height:330px;object-fit:cover;object-position:50% 18%;display:block;background:var(--sand);border-radius:2px}
-h1{font-family:var(--sans);font-weight:800;font-size:clamp(3rem,9vw,6.4rem);line-height:.95;letter-spacing:-.03em;margin-bottom:22px}
-.job{font-family:var(--sans);font-weight:700;font-size:1.15rem;margin-bottom:14px}
-.lead{max-width:34em;color:var(--mut);margin-bottom:28px}
-.btn{display:inline-block;font-family:var(--sans);font-weight:700;padding:13px 24px;background:var(--ink);color:var(--paper);text-decoration:none;margin:0 12px 12px 0;border:2px solid var(--ink);cursor:pointer}
-.btn:hover{background:var(--sky);border-color:var(--sky)}
-.btn.alt{background:transparent;color:var(--ink)}
-.btn.alt:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-section{padding:72px 0;border-top:1px solid var(--ink)}
-h2{font-family:var(--sans);font-weight:800;font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
-.sub{color:var(--mut);max-width:36em;margin-bottom:44px}
-.proj{margin-bottom:72px}
-.proj header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
-.proj h3{font-family:var(--sans);font-weight:700;font-size:1.5rem;letter-spacing:-.01em}
-.role{font-family:var(--sans);font-weight:500;font-size:.95rem;color:var(--sky)}
-.proj-body{display:grid;grid-template-columns:1fr;gap:28px}.proj-body>div{max-width:46em}
-.desc{margin-bottom:14px}
-.proj ul{padding-left:20px;color:var(--mut);margin-bottom:14px;font-size:1.02rem}
-.proj li{margin-bottom:6px}
-.stack{font-family:var(--sans);font-size:.92rem;font-weight:500;border-top:1px solid var(--line);padding-top:10px}
-figure{background:var(--sand);padding:18px;border-radius:2px;min-width:0}
-figure svg{width:100%;height:auto;display:block;font-family:var(--sans)}
-figcaption{font-family:var(--sans);font-size:.82rem;color:var(--mut);margin-top:8px}
-.legend{font-family:var(--sans);font-size:.85rem;color:var(--mut);margin:-20px 0 40px}
-.legend i{display:inline-block;width:12px;height:12px;border:2px solid var(--c);background:#FBFAF6;margin:0 6px 0 16px;vertical-align:-1px}
-.legend i:first-child{margin-left:0}
-dl.colab{display:grid;grid-template-columns:200px 1fr;border-top:1px solid var(--line)}
-dl.colab dt,dl.colab dd{padding:14px 0;border-bottom:1px solid var(--line)}
-dl.colab dt{font-family:var(--sans);font-weight:700}
-.stk{width:100%;border-collapse:collapse}
-.stk th,.stk td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
-.stk th{font-family:var(--sans);font-weight:700;width:230px}
-.stk td{font-family:var(--sans);font-weight:500;font-size:.98rem}
-.srv{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
-.srv li{padding:16px 0;border-bottom:1px solid var(--line)}
-.srv b{font-family:var(--sans);display:block;font-size:1.1rem}
-.srv span{color:var(--mut);font-size:1.02rem}
-.contact{background:var(--ink);color:var(--paper);border-top:none}
-.contact h2{font-size:clamp(2.2rem,6vw,4rem)}
-.contact .sub{color:#b7c2cc;margin-bottom:28px}
-.contact .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-.contact .btn:hover{background:var(--sky);color:#fff;border-color:var(--sky)}
-.contact .btn.alt{background:transparent;color:var(--paper)}
-footer{background:var(--ink);color:#b7c2cc;padding:0 0 40px;font-family:var(--sans);font-size:.9rem}
-
-.navcta{background:var(--ink);color:var(--paper)!important;padding:6px 14px;font-weight:700}
-.top nav a.navcta:hover{background:var(--sky);text-decoration:none}
-.quote fieldset{border:none;margin:0 0 28px;padding:0}
-.quote legend{font-family:var(--sans);font-weight:700;font-size:1.1rem;margin-bottom:12px}
-.tier{display:grid;grid-template-columns:28px 1fr;gap:6px 12px;border:1px solid var(--ink);padding:16px 18px;margin-bottom:12px;cursor:pointer;background:var(--paper)}
-.tier:has(input:checked){background:var(--sand);outline:2px solid var(--ink)}
-.tier input{margin-top:6px;accent-color:var(--sky);width:18px;height:18px}
-.tier b{font-family:var(--sans);font-size:1.1rem;display:block}
-.tier span{color:var(--mut);font-size:1.02rem;display:block}
-.tier small{display:block;margin-top:4px;font-family:var(--sans);font-weight:500;font-size:.88rem}
-.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px}
-.opts label{font-family:var(--sans);font-weight:500;display:flex;gap:10px;align-items:center}
-.opts input{accent-color:var(--sky);width:18px;height:18px}
-.fld{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-.fld label{font-family:var(--sans);font-weight:700;font-size:.95rem;display:block}
-.fld input,.fld select,.fld textarea,.full textarea{width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--ink);background:#fff;font:inherit;font-size:1rem;border-radius:0}
-.full{margin-bottom:20px}
-.full label{font-family:var(--sans);font-weight:700;font-size:.95rem}
-.tier .pr{display:block;font-style:normal;font-family:var(--sans);font-weight:700;color:var(--sky);margin-top:6px}
-.note{color:var(--mut);font-size:.95rem;margin-top:6px}
-@media(max-width:820px){.fld{grid-template-columns:1fr}}
-@media(max-width:820px){.hero{grid-template-columns:1fr;gap:28px;padding:40px 0}.hero img{width:200px;height:250px}.srv{grid-template-columns:1fr}dl.colab{grid-template-columns:1fr}dl.colab dt{border:none;padding-bottom:0}.stk th{width:auto;display:block;border:none;padding-bottom:0}.stk td{display:block}figure{overflow-x:auto}figure svg{min-width:620px}}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:5;background:var(--white);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px}
+.brand{font-weight:800;font-size:1.15rem;letter-spacing:-.02em;text-decoration:none}
+.top nav{display:flex;align-items:center;gap:26px;font-weight:500}
+.top nav a:not(.btn){text-decoration:none}.top nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-block;font:700 1rem/1.2 var(--sans);padding:14px 24px;border-radius:999px;background:var(--sky);color:#fff;border:2px solid var(--sky);text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.top .btn{padding:10px 18px}
+.btn.line{background:transparent;color:#fff;border-color:#8FA0AF}.btn.line:hover{background:#fff;color:var(--ink);border-color:#fff}
+.hero{background:var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 330px;gap:64px;align-items:end}
+.hero .txt{padding:88px 0 80px}
+h1{font-weight:800;font-size:clamp(2.5rem,5.6vw,4.3rem);line-height:1.02;letter-spacing:-.035em;max-width:12em;margin-bottom:22px;text-wrap:balance}
+.lead{color:#C3CDD6;font-size:1.18rem;max-width:33em;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 30px;margin-top:36px;font-weight:500}
+.facts li{padding-left:16px;border-left:3px solid var(--sand)}
+.hero figure{align-self:end}
+.hero img{display:block;width:330px;height:430px;object-fit:cover;object-position:50% 18%;border-radius:18px 18px 0 0}
+section{padding:88px 0}
+h2{font-weight:800;font-size:clamp(1.95rem,4vw,2.9rem);letter-spacing:-.03em;line-height:1.08;margin-bottom:12px;text-wrap:balance}
+.sub{color:var(--mut);max-width:38em;margin-bottom:40px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:30px 28px;display:flex;flex-direction:column}
+.plan h3{font-size:1.35rem;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{font-size:.82rem;font-weight:700;letter-spacing:0;background:var(--sand);color:var(--ink);padding:4px 11px;border-radius:999px}
+.price{font-weight:800;font-size:2.35rem;letter-spacing:-.035em;line-height:1.2;margin:12px 0 10px;color:var(--sky)}
+.price small{font-size:1rem;font-weight:500;letter-spacing:0;color:var(--mut)}
+.pd{color:var(--mut)}
+.plan ul{margin:20px 0;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:9px;align-content:start;flex:1}
+.plan li{padding-left:28px;position:relative}
+.plan li::before{content:"";position:absolute;left:3px;top:.38em;width:13px;height:7px;border:solid var(--sky);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.time{font-weight:700;margin-bottom:18px}
+.plan.feat{background:var(--sky);border-color:var(--sky);color:#fff}
+.feat .price,.feat .price small,.feat .pd{color:#fff}.feat ul{border-color:#7E9FE3}.feat li::before{border-color:#fff}
+.feat .btn{background:#fff;color:var(--deep);border-color:#fff}.feat .btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.feat :focus-visible,.hero :focus-visible,.end :focus-visible{outline-color:#fff}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:34px}
+.extra p{border-top:2px solid var(--ink);padding-top:14px}
+.ref{color:var(--mut);margin-top:26px;font-size:.98rem}
+.work{background:var(--white)}
+.proj{border-top:1px solid var(--line);padding:26px 0}
+.pt{display:grid;grid-template-columns:340px 1fr;gap:8px 40px}
+.proj h3{font-size:1.3rem;letter-spacing:-.02em;line-height:1.3}.pt p{max-width:42em}
+.proj details{margin:14px 0 0 380px}
+summary{cursor:pointer;font-weight:700}
+.proj summary{color:var(--sky)}
+.proj details[open]{margin-left:0}.proj details[open] summary{margin-bottom:16px}
+.proj ul{list-style:disc;padding-left:20px;color:var(--mut);display:grid;gap:6px;max-width:56em}
+.stack{font-weight:500;margin:14px 0 18px}
+.proj figure{background:var(--sand);padding:18px;border-radius:12px;overflow-x:auto}
+.proj svg{width:100%;height:auto;display:block;font-family:var(--sans)}
+figcaption{font-size:.9rem;color:var(--mut);margin-top:8px}
+.tech{border-top:1px solid var(--line);padding-top:26px}.tech>summary{font-size:1.1rem}
+.stk{width:100%;border-collapse:collapse;margin:18px 0 26px}
+.stk th,.stk td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}.stk th{width:240px}
+.colab{display:grid;grid-template-columns:240px 1fr;gap:10px 0}.colab dt{font-weight:700}
+.faq{display:grid;grid-template-columns:340px 1fr;gap:40px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq details:first-child{padding-top:0}
+.faq summary{font-size:1.1rem}.faq details p{color:var(--mut);margin-top:10px;max-width:40em}
+.quote{background:var(--sand)}.quote .sub{color:#46505A}
+form{background:var(--white);border-radius:18px;padding:34px}
+fieldset{border:0;margin-bottom:28px}legend,.fld label{font-weight:700}legend{margin-bottom:12px;font-size:1.08rem}
+.optg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid #8794A0;border-radius:12px;padding:14px 16px;cursor:pointer}
+.opt:has(:checked){border-color:var(--sky);box-shadow:inset 0 0 0 2px var(--sky)}
+.opt b{display:block;line-height:1.3}.opt em{font-style:normal;color:var(--mut)}
+input[type=radio],input[type=checkbox]{accent-color:var(--sky);width:18px;height:18px;flex:none;margin-top:3px}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 20px}.checks label{display:flex;gap:10px}
+.fld{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:22px}.fld .full{grid-column:1/-1}
+.fld input,.fld select,.fld textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;border:1px solid #8794A0;border-radius:10px;background:#fff;font:400 1rem/1.5 var(--sans);color:inherit}
+.note{color:var(--mut);margin-top:14px;font-size:.98rem}
+.end{background:var(--ink);color:#C3CDD6;padding:56px 0}
+.end .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.end b{display:block;color:#fff;font-size:1.3rem;letter-spacing:-.02em}.end li{margin-bottom:6px}
+@media(max-width:900px){.plans,.optg{grid-template-columns:1fr}.feat{order:-1}.extra,.pt,.faq,.fld,.colab{grid-template-columns:1fr}.extra{gap:20px}.proj details{margin-left:0}.faq{gap:20px}.colab dt{margin-top:8px}
+.hero .wrap{grid-template-columns:1fr;gap:0}.hero .txt{padding:52px 0 36px}.hero img{width:220px;height:260px}
+.top nav a:not(.btn){display:none}section{padding:60px 0}form{padding:22px 18px}.stk th,.stk td{display:block;width:auto}.stk th{border:0;padding-bottom:0}.proj svg{min-width:640px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>Diego Contreras</span><nav><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><a class="navcta" href="#cotizar">Cotizar</a></nav></div></div>
+<header class="top"><div class="wrap"><a class="brand" href="#inicio">Diego Contreras</a><nav aria-label="Principal"><a href="#planes">Planes</a><a href="#proyectos">Proyectos</a><a href="#preguntas">Preguntas</a><a class="btn" href="#cotizar">Cotizar</a></nav></div></header>
 <main>
-<div class="wrap hero">
-  <img src="foto.jpg" alt="Diego Contreras" width="260" height="330">
-  <div>
-    <p class="job">Desarrollador Backend, Ing. en TI (UCN)</p>
-    <h1>Diego Contreras</h1>
-    <p class="lead">Construyo APIs y servicios backend (Node.js/NestJS, Go y Python) con bases de datos, contenedores y CI/CD. También manejo frontend con React y Next.js, así que puedo llevar una idea de punta a punta. Desde Atacama, Chile, trabajo remoto.</p>
-    <a class="btn" href="#cotizar">Cotiza tu proyecto</a><a class="btn alt" href="mailto:diegocontrerasdev@proton.me">Escríbeme por correo</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">GitHub</a>
-  </div>
+<div class="hero" id="inicio"><div class="wrap"><div class="txt">
+<h1>Páginas web para que tu negocio reciba clientes</h1>
+<p class="lead">Soy Diego, desarrollador y estudiante de Ingeniería en TI en la UCN. Hago sitios claros y rápidos, y también webs con reservas y pagos en línea.</p>
+<div class="cta"><a class="btn" href="#cotizar">Cotiza tu proyecto</a><a class="btn line" href="#planes">Ver planes y precios</a></div>
+<ul class="facts"><li>Webs simples en 3 a 7 días</li><li>La Serena, Coquimbo y todo Chile</li><li>Hablas directo conmigo</li></ul>
+</div><figure><img src="foto.jpg" alt="Diego Contreras" width="330" height="430"></figure></div></div>
+<section id="planes"><div class="wrap"><h2>Planes y precios</h2><p class="sub">Elige una base y la ajustamos a tu negocio. Antes de empezar acordamos por escrito qué incluye, cuánto cuesta y cuándo se entrega.</p>
+<div class="plans"><article class="plan"><h3>Web Inicial</h3><p class="price"><small>Desde</small> $150.000</p><p class="pd">Para mostrar tu negocio y que te puedan contactar.</p><ul><li>Hasta 3 secciones</li><li>Se ve bien en celular y computador</li><li>Formulario o botón de contacto</li><li>Mapa, horarios y redes sociales</li><li>Títulos y descripciones listos para Google</li></ul><p class="time">Plazo: 3 a 7 días</p><a class="btn" href="#cotizar" data-plan="inicial">Cotizar Web Inicial</a></article>
+<article class="plan feat"><h3>Web Negocio<span class="tag">Recomendado</span></h3><p class="price"><small>Desde</small> $250.000</p><p class="pd">Para explicar bien tus servicios y recibir más consultas.</p><ul><li>Hasta 8 secciones o páginas</li><li>Todo lo de Web Inicial</li><li>Página propia para cada servicio</li><li>Galería de fotos y preguntas frecuentes</li><li>Medición de visitas</li><li>Te enseño a revisar tus resultados</li></ul><p class="time">Plazo: 1 a 2 semanas</p><a class="btn" href="#cotizar" data-plan="negocio">Cotizar Web Negocio</a></article>
+<article class="plan"><h3>Web con Reservas</h3><p class="price"><small>Desde</small> $400.000</p><p class="pd">Para cabañas, tours, canchas o tiendas que cobran en línea.</p><ul><li>Todo lo de Web Negocio</li><li>Calendario con disponibilidad</li><li>Abono o pago con MercadoPago</li><li>Panel para ver y editar reservas</li><li>Correo automático de confirmación</li></ul><p class="time">Plazo: 3 a 4 semanas</p><a class="btn" href="#cotizar" data-plan="reservas">Cotizar Web con Reservas</a></article>
 </div>
-
-<section id="proyectos"><div class="wrap">
-  <h2>Proyectos</h2>
-  <p class="sub">Los diagramas muestran la arquitectura real de cada proyecto. Los repositorios privados se muestran bajo solicitud.</p>
-  <p class="legend"><i style="--c:#2459C3"></i>Interfaz <i style="--c:#0F1B26"></i>Servicio <i style="--c:#8A6A1F"></i>Datos <i style="--c:#6B4FA3"></i>Infraestructura </p>
-  <article class="proj">
-<header><h3>Chakana Glass: ecommerce con microservicios</h3><p class="role">Desarrollo principal</p></header>
-<div class="proj-body"><div><p class="desc">Tienda online de vasos de vidrio. Backend en Go dividido en servicios y frontend en Next.js, con pagos y correos transaccionales.</p><ul><li>API Gateway con JWT y rate limiting; servicios de catálogo, pedidos y notificaciones.</li><li>Pagos con MercadoPago, imágenes en MinIO (compatible S3), eventos por pub/sub de Redis.</li><li>Login con Google (OAuth 2.0), HTTPS con Nginx y Let's Encrypt.</li></ul><p class="stack">Go, gorilla/mux, Next.js 15, React 19, PostgreSQL, Redis, MinIO, Docker, Nginx</p></div>
-<figure><svg viewBox="0 0 880 330" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4a58"/></marker></defs><line x1="120" y1="155" x2="150" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="250" y1="155" x2="280" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="400" y1="155" x2="450" y2="50" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="400" y1="155" x2="450" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="400" y1="155" x2="450" y2="260" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="590" y1="50" x2="650" y2="50" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="590" y1="60" x2="650" y2="115" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="590" y1="155" x2="650" y2="185" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="590" y1="155" x2="780" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="520" y1="230" x2="520" y2="185" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><text x="520.0" y="202.5" text-anchor="middle" font-size="11" fill="#3b4a58">pub/sub</text><rect x="10" y="125" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="65.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Cliente</text><text x="65.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Next.js 15</text><rect x="150" y="125" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="200.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Nginx</text><text x="200.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">HTTPS</text><rect x="280" y="125" width="120" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="340.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">API Gateway (Go)</text><text x="340.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">JWT + rate limit</text><rect x="450" y="20" width="140" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="520.0" y="46.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">catalog-service</text><text x="520.0" y="61.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">productos, stock</text><rect x="450" y="125" width="140" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="520.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">order-service</text><text x="520.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">carrito, pagos, cupones</text><rect x="450" y="230" width="140" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="520.0" y="256.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">notification-service</text><text x="520.0" y="271.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">emails (Resend)</text><rect x="650" y="20" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="705.0" y="54.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">PostgreSQL 16</text><rect x="650" y="95" width="110" height="50" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="705.0" y="124.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">MinIO (S3)</text><rect x="650" y="160" width="110" height="50" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="705.0" y="181.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Redis 7</text><text x="705.0" y="196.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">cache / pub-sub</text><rect x="780" y="125" width="90" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="825.0" y="159.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">MercadoPago</text></svg><figcaption>Arquitectura de Chakana Glass: gateway, microservicios en Go y almacenamiento.</figcaption></figure></div></article><article class="proj">
-<header><h3>Zableke: gestión de tutorías UCN</h3><p class="role">Desarrollo principal</p></header>
-<div class="proj-body"><div><p class="desc">Sistema para gestionar tutorías, horarios y ofertas. Monolito modular en Next.js con backend por capas y foco en seguridad.</p><ul><li>Módulos de autenticación, roles, ofertas, horarios, auditoría y notificaciones.</li><li>Rate limiting en Nginx, auditoría con claves foráneas e historial de migraciones Prisma saneado.</li><li>Pruebas unitarias, de integración y e2e (Playwright); pipeline en Jenkins; despliegue con Docker/Podman.</li></ul><p class="stack">Next.js, TypeScript, GraphQL, Prisma, PostgreSQL, Nginx, Jenkins, Playwright, Docker / Podman</p></div>
-<figure><svg viewBox="0 0 880 300" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4a58"/></marker></defs><line x1="110" y1="145" x2="140" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="250" y1="145" x2="280" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="450" y1="145" x2="490" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="600" y1="145" x2="640" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="660" y1="250" x2="690" y2="250" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><rect x="10" y="115" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="60.0" y="149.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Navegador</text><rect x="140" y="115" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="195.0" y="141.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Nginx</text><text x="195.0" y="156.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">rate limiting</text><rect x="280" y="40" width="170" height="200" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="365.0" y="99.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Next.js (monolito)</text><text x="365.0" y="114.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">App Router + API Routes</text><text x="365.0" y="129.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">GraphQL</text><text x="365.0" y="144.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Backend por capas:</text><text x="365.0" y="159.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">auth · roles · offerings</text><text x="365.0" y="174.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">schedules · audit</text><text x="365.0" y="189.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">drive · notifications</text><rect x="490" y="115" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="545.0" y="149.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Prisma ORM</text><rect x="640" y="115" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="695.0" y="149.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">PostgreSQL</text><rect x="480" y="225" width="180" height="50" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="570.0" y="254.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Jenkins CI · Playwright</text><rect x="690" y="225" width="185" height="50" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="782.5" y="254.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Docker / Podman Compose</text></svg><figcaption>Arquitectura de Zableke: Nginx, aplicación Next.js por capas, Prisma y PostgreSQL.</figcaption></figure></div></article><article class="proj">
-<header><h3>Plataforma de gestión de personal y contratos</h3><p class="role">Desarrollo principal</p></header>
-<div class="proj-body"><div><p class="desc">Plataforma web en producción para una empresa de servicios: centraliza trabajadores, contratos, vehículos, carpetas por centro de costo y órdenes de compra. Sube CVs, genera contratos desde plantillas e importa datos masivos desde Excel.</p><ul><li>API en FastAPI organizada por capas, sesión con cookies httpOnly + CSRF, 2FA, migraciones con Alembic, pruebas automatizadas y base PostgreSQL de 27 tablas con auditoría por triggers.</li><li>Frontend reconstruido en Next.js, React, TypeScript y Tailwind, 100% responsive (celular y PC) con cliente API tipado desde OpenAPI.</li><li>Contratos en Word generados desde plantillas con reemplazo de variables; extracción de datos desde CVs en PDF y DOCX.</li><li>Asistente de ayuda dentro de la página con Llama 3.2 (3B) corriendo local con Ollama, sin costo por uso, que responde con streaming según la sección donde estés; correos con Resend; archivos en MinIO (S3), HTTPS con Nginx y Let's Encrypt renovado automáticamente, despliegue con Docker Compose.</li></ul><p class="stack">Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, MinIO, Next.js, React, TypeScript, Tailwind, Ollama, Nginx, Docker Compose</p></div>
-<figure><svg viewBox="0 0 880 320" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4a58"/></marker></defs><line x1="110" y1="155" x2="140" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="240" y1="150" x2="270" y2="70" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="240" y1="160" x2="270" y2="235" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="420" y1="240" x2="470" y2="50" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="420" y1="240" x2="470" y2="135" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="420" y1="240" x2="470" y2="220" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="640" y1="135" x2="690" y2="100" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><line x1="640" y1="220" x2="690" y2="200" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#a)"/><rect x="10" y="125" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="60.0" y="159.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Navegador</text><rect x="140" y="125" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="190.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Nginx</text><text x="190.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">HTTPS</text><rect x="270" y="40" width="150" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="345.0" y="66.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Frontend (Tailwind)</text><text x="345.0" y="81.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Next.js · React · TS</text><rect x="270" y="210" width="150" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="345.0" y="236.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">API FastAPI</text><text x="345.0" y="251.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Python 3.11 + Alembic</text><rect x="470" y="20" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="555.0" y="46.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Autenticación</text><text x="555.0" y="61.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">cookies httpOnly + 2FA</text><rect x="470" y="105" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="555.0" y="131.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Contratos (.docx)</text><text x="555.0" y="146.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">plantillas y variables</text><rect x="470" y="190" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="555.0" y="216.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">CVs y Excel</text><text x="555.0" y="231.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">extracción e importación</text><rect x="690" y="60" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="775.0" y="86.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">PostgreSQL 15</text><text x="775.0" y="101.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">27 tablas · auditoría</text><rect x="690" y="170" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="775.0" y="196.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">MinIO (S3)</text><text x="775.0" y="211.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">CVs y documentos</text></svg><figcaption>Arquitectura de la plataforma: Nginx, frontend Next.js, API FastAPI, almacenamiento y base de datos.</figcaption></figure></div></article>
-  <h3 style="font-family:var(--sans);font-weight:700;font-size:1.3rem;margin-bottom:14px">Otras colaboraciones en equipo</h3>
-  <dl class="colab">
-    <dt>MARSYS</dt><dd>Plataforma de gestión académica. Backend NestJS, Prisma, PostgreSQL y GraphQL; frontend en Next.js.</dd>
-    <dt>EcoPoint</dt><dd>Reciclaje colaborativo en monorepo TypeScript con Prisma.</dd>
-  </dl>
-</div></section>
-
-<section id="stack"><div class="wrap">
-  <h2>Stack tecnológico</h2>
-  <p class="sub">Con lo que trabajo a diario.</p>
-  <table class="stk">
+<div class="extra"><p><b>¿Ya tienes una web?</b> La reviso y arreglo lo que está fallando. Desde $60.000.</p><p><b>¿Necesitas un sistema?</b> APIs, paneles, bots e integraciones a medida. Desde $1.200.000.</p></div>
+<p class="ref">Valores referenciales en pesos chilenos. Cambian según el contenido y las funciones que necesites. Dominio y hosting se pagan aparte.</p></div></section>
+<section id="proyectos" class="work"><div class="wrap"><h2>Proyectos que he desarrollado</h2><p class="sub">Los repositorios privados se muestran si los pides.</p>
+<article class="proj"><div class="pt"><h3>Tienda online: Chakana Glass</h3><p>Venta de vasos de vidrio con catálogo, carrito, cupones y pago con MercadoPago. Los correos de compra salen solos.</p></div><details><summary>Ver cómo está construido</summary><ul><li>API Gateway con JWT y rate limiting; servicios de catálogo, pedidos y notificaciones.</li><li>Pagos con MercadoPago, imágenes en MinIO (compatible S3), eventos por pub/sub de Redis.</li><li>Login con Google (OAuth 2.0), HTTPS con Nginx y Let's Encrypt.</li></ul><p class="stack">Go, gorilla/mux, Next.js 15, React 19, PostgreSQL, Redis, MinIO, Docker, Nginx</p><figure><svg viewBox="0 0 880 330" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4a58"/></marker></defs><line x1="120" y1="155" x2="150" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="250" y1="155" x2="280" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="400" y1="155" x2="450" y2="50" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="400" y1="155" x2="450" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="400" y1="155" x2="450" y2="260" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="590" y1="50" x2="650" y2="50" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="590" y1="60" x2="650" y2="115" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="590" y1="155" x2="650" y2="185" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="590" y1="155" x2="780" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><line x1="520" y1="230" x2="520" y2="185" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl1)"/><text x="520.0" y="202.5" text-anchor="middle" font-size="11" fill="#3b4a58">pub/sub</text><rect x="10" y="125" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="65.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Cliente</text><text x="65.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Next.js 15</text><rect x="150" y="125" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="200.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Nginx</text><text x="200.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">HTTPS</text><rect x="280" y="125" width="120" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="340.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">API Gateway (Go)</text><text x="340.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">JWT + rate limit</text><rect x="450" y="20" width="140" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="520.0" y="46.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">catalog-service</text><text x="520.0" y="61.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">productos, stock</text><rect x="450" y="125" width="140" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="520.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">order-service</text><text x="520.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">carrito, pagos, cupones</text><rect x="450" y="230" width="140" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="520.0" y="256.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">notification-service</text><text x="520.0" y="271.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">emails (Resend)</text><rect x="650" y="20" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="705.0" y="54.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">PostgreSQL 16</text><rect x="650" y="95" width="110" height="50" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="705.0" y="124.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">MinIO (S3)</text><rect x="650" y="160" width="110" height="50" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="705.0" y="181.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Redis 7</text><text x="705.0" y="196.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">cache / pub-sub</text><rect x="780" y="125" width="90" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="825.0" y="159.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">MercadoPago</text></svg><figcaption>Arquitectura de Chakana Glass: gateway, microservicios en Go y almacenamiento.</figcaption></figure></details></article>
+<article class="proj"><div class="pt"><h3>Gestión de tutorías: Zableke</h3><p>Sistema para tutorías de la UCN: ofertas, horarios, roles y notificaciones en un solo lugar.</p></div><details><summary>Ver cómo está construido</summary><ul><li>Módulos de autenticación, roles, ofertas, horarios, auditoría y notificaciones.</li><li>Rate limiting en Nginx, auditoría con claves foráneas e historial de migraciones Prisma saneado.</li><li>Pruebas unitarias, de integración y e2e (Playwright); pipeline en Jenkins; despliegue con Docker/Podman.</li></ul><p class="stack">Next.js, TypeScript, GraphQL, Prisma, PostgreSQL, Nginx, Jenkins, Playwright, Docker / Podman</p><figure><svg viewBox="0 0 880 300" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4a58"/></marker></defs><line x1="110" y1="145" x2="140" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl2)"/><line x1="250" y1="145" x2="280" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl2)"/><line x1="450" y1="145" x2="490" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl2)"/><line x1="600" y1="145" x2="640" y2="145" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl2)"/><line x1="660" y1="250" x2="690" y2="250" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl2)"/><rect x="10" y="115" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="60.0" y="149.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Navegador</text><rect x="140" y="115" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="195.0" y="141.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Nginx</text><text x="195.0" y="156.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">rate limiting</text><rect x="280" y="40" width="170" height="200" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="365.0" y="99.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Next.js (monolito)</text><text x="365.0" y="114.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">App Router + API Routes</text><text x="365.0" y="129.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">GraphQL</text><text x="365.0" y="144.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Backend por capas:</text><text x="365.0" y="159.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">auth · roles · offerings</text><text x="365.0" y="174.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">schedules · audit</text><text x="365.0" y="189.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">drive · notifications</text><rect x="490" y="115" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="545.0" y="149.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Prisma ORM</text><rect x="640" y="115" width="110" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="695.0" y="149.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">PostgreSQL</text><rect x="480" y="225" width="180" height="50" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="570.0" y="254.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Jenkins CI · Playwright</text><rect x="690" y="225" width="185" height="50" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="782.5" y="254.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Docker / Podman Compose</text></svg><figcaption>Arquitectura de Zableke: Nginx, aplicación Next.js por capas, Prisma y PostgreSQL.</figcaption></figure></details></article>
+<article class="proj"><div class="pt"><h3>Personal y contratos</h3><p>Plataforma en uso por una empresa de servicios. Reúne trabajadores, vehículos y órdenes de compra, y genera contratos en Word.</p></div><details><summary>Ver cómo está construido</summary><ul><li>API en FastAPI organizada por capas, sesión con cookies httpOnly + CSRF, 2FA, migraciones con Alembic, pruebas automatizadas y base PostgreSQL de 27 tablas con auditoría por triggers.</li><li>Frontend reconstruido en Next.js, React, TypeScript y Tailwind, 100% responsive (celular y PC) con cliente API tipado desde OpenAPI.</li><li>Contratos en Word generados desde plantillas con reemplazo de variables; extracción de datos desde CVs en PDF y DOCX.</li><li>Asistente de ayuda dentro de la página con Llama 3.2 (3B) corriendo local con Ollama, sin costo por uso, que responde con streaming según la sección donde estés; correos con Resend; archivos en MinIO (S3), HTTPS con Nginx y Let's Encrypt renovado automáticamente, despliegue con Docker Compose.</li></ul><p class="stack">Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, MinIO, Next.js, React, TypeScript, Tailwind, Ollama, Nginx, Docker Compose</p><figure><svg viewBox="0 0 880 320" role="img" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4a58"/></marker></defs><line x1="110" y1="155" x2="140" y2="155" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="240" y1="150" x2="270" y2="70" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="240" y1="160" x2="270" y2="235" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="420" y1="240" x2="470" y2="50" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="420" y1="240" x2="470" y2="135" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="420" y1="240" x2="470" y2="220" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="640" y1="135" x2="690" y2="100" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><line x1="640" y1="220" x2="690" y2="200" stroke="#3b4a58" stroke-width="1.4" marker-end="url(#fl3)"/><rect x="10" y="125" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="60.0" y="159.0" text-anchor="middle" font-size="12.5" fill="#0F1B26">Navegador</text><rect x="140" y="125" width="100" height="60" rx="3" fill="#FBFAF6" stroke="#6B4FA3" stroke-width="2"/><text x="190.0" y="151.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Nginx</text><text x="190.0" y="166.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">HTTPS</text><rect x="270" y="40" width="150" height="60" rx="3" fill="#FBFAF6" stroke="#2459C3" stroke-width="2"/><text x="345.0" y="66.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Frontend (Tailwind)</text><text x="345.0" y="81.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Next.js · React · TS</text><rect x="270" y="210" width="150" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="345.0" y="236.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">API FastAPI</text><text x="345.0" y="251.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Python 3.11 + Alembic</text><rect x="470" y="20" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="555.0" y="46.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Autenticación</text><text x="555.0" y="61.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">cookies httpOnly + 2FA</text><rect x="470" y="105" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="555.0" y="131.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">Contratos (.docx)</text><text x="555.0" y="146.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">plantillas y variables</text><rect x="470" y="190" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#0F1B26" stroke-width="2"/><text x="555.0" y="216.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">CVs y Excel</text><text x="555.0" y="231.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">extracción e importación</text><rect x="690" y="60" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="775.0" y="86.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">PostgreSQL 15</text><text x="775.0" y="101.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">27 tablas · auditoría</text><rect x="690" y="170" width="170" height="60" rx="3" fill="#FBFAF6" stroke="#8A6A1F" stroke-width="2"/><text x="775.0" y="196.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">MinIO (S3)</text><text x="775.0" y="211.5" text-anchor="middle" font-size="12.5" fill="#0F1B26">CVs y documentos</text></svg><figcaption>Arquitectura de la plataforma: Nginx, frontend Next.js, API FastAPI, almacenamiento y base de datos.</figcaption></figure></details></article>
+<details class="tech"><summary>Tecnologías y colaboraciones en equipo</summary><table class="stk">
     <tr><th>Backend</th><td>Node.js, NestJS, Go, Python, Java, REST, GraphQL, WebSocket, Prisma</td></tr>
     <tr><th>Frontend (base sólida)</th><td>React, Next.js, TypeScript, Tailwind CSS, Flutter, HTML semántico</td></tr>
     <tr><th>Datos</th><td>PostgreSQL, Redis, MinIO / S3, SQL</td></tr>
     <tr><th>Infraestructura y DevOps</th><td>Docker, Podman, Nginx, Terraform, Jenkins, GitHub Actions, Oracle Cloud, LocalStack</td></tr>
     <tr><th>IoT</th><td>ESP32, Arduino, PlatformIO, BLE</td></tr>
     <tr><th>Calidad y seguridad</th><td>Playwright, pruebas de integración, OAuth 2.0 / JWT, rate limiting</td></tr>
-  </table>
-</div></section>
-
-<section id="servicios"><div class="wrap">
-  <h2>En qué puedo ayudarte</h2>
-  <p class="sub">Trabajo por proyecto, con plazo y precio claros desde el inicio.</p>
-  <ul class="srv">
-    <li><b>APIs y servicios backend</b><span>Diseño e implementación de APIs REST o GraphQL con autenticación, base de datos y documentación.</span></li>
-    <li><b>Integraciones</b><span>Pagos, correos, login con Google y conexión con servicios externos.</span></li>
-    <li><b>Bots y automatización</b><span>Bots de Telegram o WhatsApp y scripts en Python que reemplazan tareas manuales.</span></li>
-    <li><b>Despliegue</b><span>Contenedores con Docker, proxy con Nginx y pipelines de CI/CD para que tu proyecto quede funcionando.</span></li>
-    <li><b>Páginas y paneles</b><span>Frontend en React o Next.js conectado a tu backend, o una página simple para tu negocio.</span></li>
-  </ul>
-</div></section>
-
-<section id="cotizar" class="quote"><div class="wrap">
-  <h2>Cotiza tu proyecto</h2>
-  <p class="sub">Los valores son referenciales y se ajustan según el alcance. Elige el tipo de proyecto, cuéntame qué necesitas y se abre tu correo con la solicitud ya escrita. Te respondo con una propuesta.</p>
-  <form id="qf">
-    <fieldset><legend>¿Qué tipo de proyecto es?</legend>
-      <label class="tier"><input type="radio" name="t" value="Página web simple (landing, sin backend)" data-p="desde $120.000 CLP" required><div><b>Página web simple</b><span>Landing o sitio informativo. No necesita backend: es rápida, segura y barata de mantener.</span><em class="pr">Desde $120.000 CLP</em><small>Plazo orientativo: 3 a 7 días</small></div></label>
-      <label class="tier"><input type="radio" name="t" value="Tráfico medio (100 a 1.000 usuarios a la vez)" data-p="desde $1.200.000 CLP"><div><b>Tráfico medio: 100 a 1.000 usuarios a la vez</b><span>API con base de datos, caché y contenedores, con balanceo de carga y pruebas de carga.</span><em class="pr">Desde $1.200.000 CLP</em><small>Plazo orientativo: 3 a 6 semanas</small></div></label>
-      <label class="tier"><input type="radio" name="t" value="Alto tráfico (más de 1.500 usuarios simultáneos)" data-p="desde $3.500.000 CLP"><div><b>Alto tráfico: más de 1.500 usuarios simultáneos</b><span>Arquitectura escalable: varias instancias, colas, caché, réplicas de base de datos y monitoreo. Se cotiza a medida tras un análisis.</span><em class="pr">Desde $3.500.000 CLP · cotización a medida</em><small>Plazo: se define tras el análisis</small></div></label>
-      <label class="tier"><input type="radio" name="t" value="Mi idea es distinta (a medida)"><div><b>Mi idea es distinta</b><span>Si lo que necesitas no calza con estas opciones, descríbelo abajo y te cotizo a medida.</span><em class="pr">A medida</em></div></label>
-    </fieldset>
-    <fieldset><legend>¿Qué necesita? (opcional)</legend>
-      <div class="opts">
-        <label><input type="checkbox" name="o" value="Login de usuarios"> Login de usuarios</label>
-        <label><input type="checkbox" name="o" value="Pagos en línea"> Pagos en línea</label>
-        <label><input type="checkbox" name="o" value="Panel de administración"> Panel de administración</label>
-        <label><input type="checkbox" name="o" value="Correos automáticos"> Correos automáticos</label>
-        <label><input type="checkbox" name="o" value="Bot de Telegram o WhatsApp"> Bot de Telegram o WhatsApp</label>
-        <label><input type="checkbox" name="o" value="Despliegue y dominio"> Despliegue y dominio</label>
-      </div>
-    </fieldset>
-    <div class="fld">
-      <div><label for="qn">Tu nombre</label><input id="qn" name="n" autocomplete="name" required></div>
-      <div><label for="qp">¿Para cuándo lo necesitas?</label><select id="qp"><option>Sin apuro</option><option>En 1 mes</option><option>En 2 semanas</option><option>Urgente (esta semana)</option></select></div>
-    </div>
-    <div class="full"><label for="qd">Cuéntame tu idea (si es distinta a las opciones de arriba, descríbela aquí)</label><textarea id="qd" rows="4" placeholder="Qué quieres construir y para quién."></textarea></div>
-    <button class="btn" type="submit">Enviar cotización por correo</button>
-    <p class="note">Esta página no guarda tus datos: solo arma el mensaje y abre tu programa de correo.</p>
-  </form>
-</div></section>
-
-<section id="contacto" class="contact"><div class="wrap">
-  <h2>Hablemos</h2>
-  <p class="sub">Cotizar no cuesta nada. Cuéntame qué necesitas y te respondo con una propuesta.</p>
-  <a class="btn" href="mailto:diegocontrerasdev@proton.me">diegocontrerasdev@proton.me</a><a class="btn alt" href="https://github.com/DiegoContreras-dev">github.com/DiegoContreras-dev</a>
-</div></section>
+  </table><dl class="colab">
+    <dt>MARSYS</dt><dd>Plataforma de gestión académica. Backend NestJS, Prisma, PostgreSQL y GraphQL; frontend en Next.js.</dd>
+    <dt>EcoPoint</dt><dd>Reciclaje colaborativo en monorepo TypeScript con Prisma.</dd>
+  </dl></details></div></section>
+<section id="preguntas"><div class="wrap faq"><h2>Preguntas frecuentes</h2><div><details><summary>¿Cómo se paga?</summary><p>La mitad al comenzar y la otra mitad al entregar. Antes de empezar te mando por escrito qué incluye, el precio y el plazo.</p></details><details><summary>¿El dominio y el hosting están incluidos?</summary><p>No, van aparte y quedan a tu nombre. Te ayudo a elegirlos y a dejarlos funcionando.</p></details><details><summary>Ya tengo una página, ¿la puedes mejorar?</summary><p>Sí. Necesito los accesos al sitio. Primero lo reviso y te digo qué conviene arreglar; los arreglos parten en $60.000.</p></details><details><summary>¿Qué necesitas de mí?</summary><p>Textos, fotos, precios y alguien que responda dudas. Si no tienes los textos listos, los ordenamos juntos.</p></details><details><summary>¿Haces sistemas más grandes?</summary><p>Sí: APIs, paneles e integraciones desde $1.200.000. Si esperas más de 1.500 usuarios simultáneos, el valor parte en $3.500.000 y se define tras un análisis.</p></details></div></div></section>
+<section id="cotizar" class="quote"><div class="wrap"><h2>Cotiza tu proyecto</h2><p class="sub">Cotizar no cuesta nada. Completa lo que sepas y se abrirá tu correo con el mensaje escrito.</p>
+<form id="qf"><fieldset><legend>¿Qué necesitas?</legend><div class="optg"><label class="opt"><input type="radio" name="t" value="Web Inicial" data-k="inicial" data-p="desde $150.000" required><span><b>Web Inicial</b><em>Desde $150.000</em></span></label><label class="opt"><input type="radio" name="t" value="Web Negocio" data-k="negocio" data-p="desde $250.000" required><span><b>Web Negocio</b><em>Desde $250.000</em></span></label><label class="opt"><input type="radio" name="t" value="Web con Reservas" data-k="reservas" data-p="desde $400.000" required><span><b>Web con Reservas</b><em>Desde $400.000</em></span></label><label class="opt"><input type="radio" name="t" value="Arreglar mi web actual" data-k="arreglo" data-p="desde $60.000" required><span><b>Arreglar mi web actual</b><em>Desde $60.000</em></span></label><label class="opt"><input type="radio" name="t" value="Sistema a medida" data-k="sistema" data-p="desde $1.200.000" required><span><b>Sistema a medida</b><em>Desde $1.200.000</em></span></label><label class="opt"><input type="radio" name="t" value="Otra idea" data-k="otra" data-p="a convenir" required><span><b>Otra idea</b><em>A convenir</em></span></label></div></fieldset>
+<fieldset><legend>Funciones (opcional)</legend><div class="checks"><label><input type="checkbox" name="o" value="Reservas"> Reservas</label><label><input type="checkbox" name="o" value="Pagos en línea"> Pagos en línea</label><label><input type="checkbox" name="o" value="Inicio de sesión"> Inicio de sesión</label><label><input type="checkbox" name="o" value="Panel de administración"> Panel de administración</label><label><input type="checkbox" name="o" value="Correos automáticos"> Correos automáticos</label><label><input type="checkbox" name="o" value="Bot de Telegram o WhatsApp"> Bot de Telegram o WhatsApp</label><label><input type="checkbox" name="o" value="Dominio y publicación"> Dominio y publicación</label></div></fieldset>
+<div class="fld"><label>Tu nombre<input name="n" autocomplete="name" required></label><label>¿Para cuándo?<select name="p"><option>Sin apuro</option><option>En 1 mes</option><option>En 2 semanas</option><option>Esta semana</option></select></label><label class="full">Cuéntame de tu negocio<textarea name="d" rows="4" placeholder="Qué haces y qué te gustaría que la web resuelva."></textarea></label></div>
+<button class="btn" type="submit">Escribir el correo</button><p class="note" id="st" role="status">Esta página no guarda tus datos.</p></form></div></section>
 </main>
-<footer><div class="wrap">© 2026 Diego Contreras · Atacama, Chile</div></footer>
+<footer class="end"><div class="wrap"><div><b>Diego Contreras</b>Páginas web, reservas y sistemas a medida.</div><ul><li><a href="mailto:diegocontrerasdev@proton.me">diegocontrerasdev@proton.me</a></li><li><a href="https://github.com/DiegoContreras-dev">github.com/DiegoContreras-dev</a></li><li>© 2026 Diego Contreras</li></ul></div></footer>
 <script>
-document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
-var o=[].map.call(f.querySelectorAll('input[name=o]:checked'),function(x){return x.value});
-var t=f.querySelector('input[name=t]:checked');
-var msg='Hola Diego, quiero cotizar un proyecto.
-
-Nombre: '+f.n.value+'
-Tipo: '+(t?t.value:'')+(t&&t.dataset.p?' ('+t.dataset.p+')':'')+'
-Necesito: '+(o.length?o.join(', '):'por definir')+'
-Plazo: '+f.querySelector('#qp').value+'
-Idea: '+(f.querySelector('#qd').value||'te cuento por aquí');
-location.href='mailto:diegocontrerasdev@proton.me?subject='+encodeURIComponent('Cotización: '+f.n.value)+'&body='+encodeURIComponent(msg);});
+var f=document.getElementById('qf');
+document.querySelectorAll('[data-plan]').forEach(function(a){a.addEventListener('click',function(){f.querySelector('[data-k="'+a.dataset.plan+'"]').checked=true})});
+f.addEventListener('submit',function(e){e.preventDefault();
+var t=f.querySelector('input[name=t]:checked'),o=[].map.call(f.querySelectorAll('input[name=o]:checked'),function(x){return x.value});
+var msg=['Hola Diego, quiero cotizar un proyecto.','','Nombre: '+f.n.value,'Proyecto: '+t.value+' ('+t.dataset.p+')','Necesito: '+(o.length?o.join(', '):'por definir'),'Plazo: '+f.p.value,'Idea: '+(f.d.value||'por contar')].join('\r\n');
+document.getElementById('st').textContent='Se abrió tu correo con el mensaje listo. Si no pasó nada, escríbeme a diegocontrerasdev@proton.me.';
+location.href='mailto:diegocontrerasdev@proton.me?subject='+encodeURIComponent('Cotización: '+f.n.value)+'&body='+encodeURIComponent(msg)});
 </script>
 </body>
 </html>
